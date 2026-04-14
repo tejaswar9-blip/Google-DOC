@@ -10,12 +10,63 @@ import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.logging.Level;
 // import io.github.bonigarcia.wdm.WebDriverManager;
 import demo.wrappers.Wrappers;
 
+ 
 public class TestCases {
-    ChromeDriver driver;
+    ChromeDriver driver; 
+    
+    @Test
+    public void testCase01() throws InterruptedException {
+        System.out.println("Start Test Case: testCase01");
+        
+        // 1. Navigate to the form
+        driver.get("https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform");
+        Wrappers.waitForElement(driver, By.xpath("//span[text()='Name']"));
+
+        // 2. Fill in "Crio Learner" in the 1st text box (Name)
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='Name']]//input[@type='text']"), "Crio Learner");
+
+        // 3. Write "I want to be the best QA Engineer! [epoch time]"
+        long epoch = System.currentTimeMillis() / 1000;
+        String message = "I want to be the best QA Engineer! " + epoch;
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='Why are you practicing Automation?']]//textarea"), message);
+
+        // 4. Enter Automation Experience (Radio button)
+        Wrappers.clickElement(driver, By.xpath("//span[text()='0 - 2']"));
+
+        // 5. Select Java, Selenium, and TestNG (Checkboxes)
+        Wrappers.clickElement(driver, By.xpath("//span[text()='Java']"));
+        Wrappers.clickElement(driver, By.xpath("//span[text()='Selenium']"));
+        Wrappers.clickElement(driver, By.xpath("//span[text()='TestNG']"));
+
+        // 6. Address Dropdown (Selecting "Mr")
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='How should you be addressed?']]//div[@role='listbox']"));
+        Wrappers.clickElement(driver, By.xpath("//div[@role='option']//span[text()='Mr']"));
+
+        // 7. Date 7 days ago
+        LocalDate date7DaysAgo = LocalDate.now().minusDays(7);
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']"), String.format("%02d", date7DaysAgo.getDayOfMonth()));
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']"), String.format("%02d", date7DaysAgo.getMonthValue()));
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Year']/ancestor::div[contains(@class,'rFrNMe')]"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Year']"), String.valueOf(date7DaysAgo.getYear()));
+
+        // 8. Provide the time (07:30)
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']/ancestor::div[contains(@class,'rFrNMe')]"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']"), "07");
+        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']/ancestor::div[contains(@class,'rFrNMe')]"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']"), "30");
+
+        // 9. Submit the form
+        driver.findElement(By.xpath("//span[text()='Submit']")).click();
+        Thread.sleep(2000);
+    }
 
     /*
      * TODO: Write your tests here with testng @Test annotation. 

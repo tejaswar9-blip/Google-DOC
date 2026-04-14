@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sample Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    label { display: block; margin-top: 16px; }
+    input, textarea, select { width: 100%; max-width: 400px; padding: 8px; margin-top: 4px; }
+    .option-group label { display: inline-flex; align-items: center; margin-right: 16px; }
+    .option-group input { margin-right: 6px; }
+    #thanks-message { display: none; margin-top: 24px; font-size: 18px; color: green; }
+  </style>
+</head>
+<body>
+  <h1>Sample Form</h1>
+  <form id="sampleForm">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" placeholder="Enter your message"></textarea>
+
+    <fieldset>
+      <legend>Automation Experience</legend>
+      <div class="option-group">
+        <label><input type="radio" name="experience" value="0-2" />0-2</label>
+        <label><input type="radio" name="experience" value="3-5" />3-5</label>
+        <label><input type="radio" name="experience" value="5+" />5+</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Tools</legend>
+      <div class="option-group">
+        <label><input type="checkbox" name="tools" value="Java" />Java</label>
+        <label><input type="checkbox" name="tools" value="Selenium" />Selenium</label>
+        <label><input type="checkbox" name="tools" value="TestNG" />TestNG</label>
+      </div>
+    </fieldset>
+
+    <label for="title">How should we address you?</label>
+    <select id="title" name="title">
+      <option value="Mr">Mr</option>
+      <option value="Ms">Ms</option>
+      <option value="Other">Other</option>
+    </select>
+
+    <label for="date">Choose a date</label>
+    <input type="date" id="date" name="date" />
+
+    <label for="time">Choose a time</label>
+    <input type="time" id="time" name="time" />
+
+    <button type="submit" id="submit">Submit</button>
+  </form>
+  <div id="thanks-message">Thanks for your response</div>
+
+  <script>
+    const form = document.getElementById('sampleForm');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      form.style.display = 'none';
+      document.getElementById('thanks-message').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
