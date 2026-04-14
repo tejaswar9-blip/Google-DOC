@@ -5,828 +5,220 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1776150542.067][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1776150543.022][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"146.0.7680.155\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"146.0.7680.165 (4b989da09e15a7dc0de0785cb5ff232aadae3f0f-refs/branch-heads/7680@{#2932})\",\n         \"userDataDir\": \"C:\\\\Users\\\\tejas\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir26148_1128818403\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:60019\"\n      },\n      \"goog:processID\": 16220,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"8e24a0307fe7c623e1bedbcbdb1a7a3c\"\n}\n"
+            "COMMAND": "[1776151657.713][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1776151658.319][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"146.0.7680.155\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"146.0.7680.165 (4b989da09e15a7dc0de0785cb5ff232aadae3f0f-refs/branch-heads/7680@{#2932})\",\n         \"userDataDir\": \"C:\\\\Users\\\\tejas\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir18760_1088783662\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:58597\"\n      },\n      \"goog:processID\": 20944,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"ac6380a99d0dd038edfb1a6139bd4c0c\"\n}\n"
         },
         {
-            "COMMAND": "[1776150543.356][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND MaximizeWindow {\n}\n",
-            "RESPONSE": "[1776150543.437][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE MaximizeWindow {\n   \"height\": 688,\n   \"width\": 1296,\n   \"x\": -7,\n   \"y\": -7\n}\n"
+            "COMMAND": "[1776151658.474][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1776151658.512][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE MaximizeWindow {\n   \"height\": 688,\n   \"width\": 1296,\n   \"x\": -7,\n   \"y\": -7\n}\n"
         },
         {
-            "COMMAND": "[1776150543.469][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n}\n",
-            "RESPONSE": "[1776150544.914][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE Navigate\n"
+            "COMMAND": "[1776151658.528][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n}\n",
+            "RESPONSE": "[1776151659.924][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1776150544.932][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Name']\"\n}\n",
-            "RESPONSE": "[1776150544.948][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.21\"\n}\n"
+            "COMMAND": "[1776151659.941][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Name']\"\n}\n",
+            "RESPONSE": "[1776151659.954][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.21\"\n}\n"
         },
         {
-            "COMMAND": "[1776150544.982][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Name']]//input[@type='text']\"\n}\n",
-            "RESPONSE": "[1776150544.993][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\"\n}\n"
+            "COMMAND": "[1776151659.979][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Name']]//input[@type='text']\"\n}\n",
+            "RESPONSE": "[1776151659.989][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\"\n}\n"
         },
         {
-            "COMMAND": "[1776150545.010][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\"\n}\n",
-            "RESPONSE": "[1776150545.022][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled false\n"
+            "COMMAND": "[1776151660.002][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\"\n}\n",
+            "RESPONSE": "[1776151660.009][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled false\n"
         },
         {
-            "COMMAND": "[1776150545.528][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Name']]//input[@type='text']\"\n}\n",
-            "RESPONSE": "[1776150545.538][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\"\n}\n"
+            "COMMAND": "[1776151660.517][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Name']]//input[@type='text']\"\n}\n",
+            "RESPONSE": "[1776151660.533][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\"\n}\n"
         },
         {
-            "COMMAND": "[1776150545.559][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\"\n}\n",
-            "RESPONSE": "[1776150545.571][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151660.549][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\"\n}\n",
+            "RESPONSE": "[1776151660.553][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150545.577][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClearElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\"\n}\n",
-            "RESPONSE": "[1776150545.615][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClearElement\n"
+            "COMMAND": "[1776151660.556][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClearElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\"\n}\n",
+            "RESPONSE": "[1776151660.583][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1776150545.620][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND TypeElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.8\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
-            "RESPONSE": "[1776150545.719][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE TypeElement\n"
+            "COMMAND": "[1776151660.587][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND TypeElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.7\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
+            "RESPONSE": "[1776151660.657][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1776150545.725][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Why are you practicing Automation?']]//textarea\"\n}\n",
-            "RESPONSE": "[1776150545.734][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.9\"\n}\n"
+            "COMMAND": "[1776151660.663][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='Why are you practicing Automation?']]//textarea\"\n}\n",
+            "RESPONSE": "[1776151660.678][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.8\"\n}\n"
         },
         {
-            "COMMAND": "[1776150545.750][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.9\"\n}\n",
-            "RESPONSE": "[1776150545.759][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151660.697][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.8\"\n}\n",
+            "RESPONSE": "[1776151660.702][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150545.763][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClearElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.9\"\n}\n",
-            "RESPONSE": "[1776150545.798][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClearElement\n"
+            "COMMAND": "[1776151660.704][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClearElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.8\"\n}\n",
+            "RESPONSE": "[1776151660.769][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1776150545.801][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND TypeElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.9\",\n   \"text\": \"I want to be the best QA Engineer! 1776150545\",\n   \"value\": [ \"I\", \" \", \"w\", \"a\", \"n\", \"t\", \" \", \"t\", \"o\", \" \", \"b\", \"e\", \" \", \"t\", \"h\", \"e\", \" \", \"b\", \"e\", \"s\", \"t\", \" \", \"Q\", \"A\", \" \", \"E\", \"n\", \"g\", \"i\", \"n\", \"e\", \"e\", \"r\", \"!\", \" \", \"1\", \"7\", \"7\", \"6\", \"1\", \"5\", \"0\", \"5\", \"4\", \"5\" ]\n}\n",
-            "RESPONSE": "[1776150546.035][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE TypeElement\n"
+            "COMMAND": "[1776151660.772][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND TypeElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.8\",\n   \"text\": \"I want to be the best QA Engineer! 1776151660\",\n   \"value\": [ \"I\", \" \", \"w\", \"a\", \"n\", \"t\", \" \", \"t\", \"o\", \" \", \"b\", \"e\", \" \", \"t\", \"h\", \"e\", \" \", \"b\", \"e\", \"s\", \"t\", \" \", \"Q\", \"A\", \" \", \"E\", \"n\", \"g\", \"i\", \"n\", \"e\", \"e\", \"r\", \"!\", \" \", \"1\", \"7\", \"7\", \"6\", \"1\", \"5\", \"1\", \"6\", \"6\", \"0\" ]\n}\n",
+            "RESPONSE": "[1776151660.923][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1776150546.045][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='0 - 2']\"\n}\n",
-            "RESPONSE": "[1776150546.060][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.27\"\n}\n"
+            "COMMAND": "[1776151660.926][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='0 - 2']\"\n}\n",
+            "RESPONSE": "[1776151660.939][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.27\"\n}\n"
         },
         {
-            "COMMAND": "[1776150546.078][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.27\"\n}\n",
-            "RESPONSE": "[1776150546.085][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151660.953][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.27\"\n}\n",
+            "RESPONSE": "[1776151660.957][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150546.088][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.27\"\n}\n",
-            "RESPONSE": "[1776150546.188][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151660.959][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.27\"\n}\n",
+            "RESPONSE": "[1776151661.025][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150546.199][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Java']\"\n}\n",
-            "RESPONSE": "[1776150546.219][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.28\"\n}\n"
+            "COMMAND": "[1776151661.030][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Java']\"\n}\n",
+            "RESPONSE": "[1776151661.040][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.28\"\n}\n"
         },
         {
-            "COMMAND": "[1776150546.239][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.28\"\n}\n",
-            "RESPONSE": "[1776150546.248][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151661.057][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.28\"\n}\n",
+            "RESPONSE": "[1776151661.066][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150546.251][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.28\"\n}\n",
-            "RESPONSE": "[1776150546.319][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151661.068][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.28\"\n}\n",
+            "RESPONSE": "[1776151661.120][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150546.327][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Selenium']\"\n}\n",
-            "RESPONSE": "[1776150546.344][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.29\"\n}\n"
+            "COMMAND": "[1776151661.125][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Selenium']\"\n}\n",
+            "RESPONSE": "[1776151661.149][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.29\"\n}\n"
         },
         {
-            "COMMAND": "[1776150546.364][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.29\"\n}\n",
-            "RESPONSE": "[1776150546.370][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151661.180][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.29\"\n}\n",
+            "RESPONSE": "[1776151661.190][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150546.375][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.29\"\n}\n",
-            "RESPONSE": "[1776150546.447][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151661.196][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.29\"\n}\n",
+            "RESPONSE": "[1776151661.284][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150546.450][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='TestNG']\"\n}\n",
-            "RESPONSE": "[1776150546.464][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.30\"\n}\n"
+            "COMMAND": "[1776151661.287][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='TestNG']\"\n}\n",
+            "RESPONSE": "[1776151661.303][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.30\"\n}\n"
         },
         {
-            "COMMAND": "[1776150546.483][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.30\"\n}\n",
-            "RESPONSE": "[1776150546.490][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151661.326][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.30\"\n}\n",
+            "RESPONSE": "[1776151661.346][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150546.496][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.30\"\n}\n",
-            "RESPONSE": "[1776150546.565][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151661.352][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.30\"\n}\n",
+            "RESPONSE": "[1776151661.426][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150546.568][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='How should you be addressed?']]//div[@role='listbox']\"\n}\n",
-            "RESPONSE": "[1776150546.582][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.31\"\n}\n"
+            "COMMAND": "[1776151661.430][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='How should you be addressed?']]//div[@role='listbox']\"\n}\n",
+            "RESPONSE": "[1776151661.440][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.31\"\n}\n"
         },
         {
-            "COMMAND": "[1776150546.601][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.31\"\n}\n",
-            "RESPONSE": "[1776150546.615][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151661.458][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.31\"\n}\n",
+            "RESPONSE": "[1776151661.466][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150546.620][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.31\"\n}\n",
-            "RESPONSE": "[1776150546.686][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151661.468][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.31\"\n}\n",
+            "RESPONSE": "[1776151661.515][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150546.689][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='option']//span[text()='Mr']\"\n}\n",
-            "RESPONSE": "[1776150546.704][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.33\"\n}\n"
+            "COMMAND": "[1776151661.517][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='option']//span[text()='Mr']\"\n}\n",
+            "RESPONSE": "[1776151661.525][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.32\"\n}\n"
         },
         {
-            "COMMAND": "[1776150547.231][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='option']//span[text()='Mr']\"\n}\n",
-            "RESPONSE": "[1776150547.237][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.34\"\n}\n"
+            "COMMAND": "[1776151662.041][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='option']//span[text()='Mr']\"\n}\n",
+            "RESPONSE": "[1776151662.051][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.36\"\n}\n"
         },
         {
-            "COMMAND": "[1776150547.263][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND IsElementEnabled {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.34\"\n}\n",
-            "RESPONSE": "[1776150547.269][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1776151662.078][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.36\"\n}\n",
+            "RESPONSE": "[1776151662.085][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150547.272][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND ClickElement {\n   \"id\": \"f.B33A640A06977B9121948F646B83A582.d.97ED24D09230981BC8F1F8BE8E1BF4A3.e.34\"\n}\n",
-            "RESPONSE": "[1776150547.349][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE ClickElement\n"
+            "COMMAND": "[1776151662.087][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.36\"\n}\n",
+            "RESPONSE": "[1776151662.159][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150547.352][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150547.385][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.173][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@type='date']\"\n}\n",
+            "RESPONSE": "[1776151662.200][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.9\"\n}\n"
         },
         {
-            "COMMAND": "[1776150547.908][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150547.916][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.219][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.9\"\n}\n",
+            "RESPONSE": "[1776151662.226][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150548.424][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150548.431][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.229][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClearElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.9\"\n}\n",
+            "RESPONSE": "[1776151662.258][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1776150548.926][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150548.934][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.262][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND TypeElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.9\",\n   \"text\": \"2026-04-07\",\n   \"value\": [ \"2\", \"0\", \"2\", \"6\", \"-\", \"0\", \"4\", \"-\", \"0\", \"7\" ]\n}\n",
+            "RESPONSE": "[1776151662.339][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1776150549.442][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150549.451][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.342][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']\"\n}\n",
+            "RESPONSE": "[1776151662.366][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.10\"\n}\n"
         },
         {
-            "COMMAND": "[1776150549.961][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150549.977][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.381][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.10\"\n}\n",
+            "RESPONSE": "[1776151662.387][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150550.479][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150550.494][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.389][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClearElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.10\"\n}\n",
+            "RESPONSE": "[1776151662.407][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1776150550.997][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150551.015][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.410][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND TypeElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.10\",\n   \"text\": \"07\",\n   \"value\": [ \"0\", \"7\" ]\n}\n",
+            "RESPONSE": "[1776151662.449][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1776150551.531][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150551.550][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.451][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']\"\n}\n",
+            "RESPONSE": "[1776151662.465][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.11\"\n}\n"
         },
         {
-            "COMMAND": "[1776150552.046][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150552.063][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.474][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND IsElementEnabled {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.11\"\n}\n",
+            "RESPONSE": "[1776151662.481][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1776150552.580][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150552.597][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.483][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClearElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.11\"\n}\n",
+            "RESPONSE": "[1776151662.508][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1776150553.110][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150553.124][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.512][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND TypeElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.11\",\n   \"text\": \"30\",\n   \"value\": [ \"3\", \"0\" ]\n}\n",
+            "RESPONSE": "[1776151662.554][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1776150553.629][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150553.659][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.556][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']\"\n}\n",
+            "RESPONSE": "[1776151662.565][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.10\"\n}\n"
         },
         {
-            "COMMAND": "[1776150554.177][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150554.193][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.567][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']\"\n}\n",
+            "RESPONSE": "[1776151662.572][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.11\"\n}\n"
         },
         {
-            "COMMAND": "[1776150554.709][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150554.723][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.592][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Submit']\"\n}\n",
+            "RESPONSE": "[1776151662.604][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.47\"\n}\n"
         },
         {
-            "COMMAND": "[1776150555.243][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150555.252][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151662.606][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND ClickElement {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.B9C1306EF48B40996AB22D5F420923FA.e.47\"\n}\n",
+            "RESPONSE": "[1776151663.459][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1776150555.759][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150555.767][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151663.462][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1776151663.467][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE GetUrl \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/formResponse\"\n"
         },
         {
-            "COMMAND": "[1776150556.276][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150556.283][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151663.470][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND GetTitle {\n}\n",
+            "RESPONSE": "[1776151663.474][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE GetTitle \"QA Assignment - Automate Google Forms\"\n"
         },
         {
-            "COMMAND": "[1776150556.792][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150556.801][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151663.477][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(.,'Invalid time') ]\"\n}\n",
+            "RESPONSE": "[1776151663.486][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1776150557.308][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150557.315][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151663.489][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//*[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'thanks for your response') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'your response has been recorded') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'thank you for your response') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'response has been recorded')]\"\n}\n",
+            "RESPONSE": "[1776151663.514][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.0FDDA0E8714E00C252441932900D951C.d.905FFEC88030529BC947574D7BE0BC2A.e.53\"\n}\n"
         },
         {
-            "COMMAND": "[1776150557.825][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150557.831][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150558.327][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150558.337][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150558.841][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150558.848][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150559.359][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150559.367][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150559.875][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150559.881][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150560.392][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150560.399][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150560.908][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150560.914][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150561.428][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150561.444][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150561.959][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150561.968][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150562.460][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150562.468][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150562.476][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150562.485][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150562.990][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150562.997][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150563.507][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150563.515][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150564.026][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150564.033][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150564.527][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150564.536][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150565.026][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150565.033][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150565.545][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150565.560][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150566.074][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150566.081][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150566.592][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150566.599][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150567.093][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150567.101][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150567.611][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150567.622][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150568.142][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150568.149][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150568.650][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150568.667][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150569.181][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150569.207][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150569.728][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150569.741][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150570.245][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150570.260][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150570.776][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150570.783][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150571.279][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150571.297][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150571.810][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150571.827][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150572.346][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150572.359][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150572.875][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150572.882][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150573.380][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150573.400][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150573.909][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150573.916][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150574.416][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150574.442][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150574.959][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150574.966][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150575.475][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150575.482][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150575.981][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150576.007][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150576.528][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150576.542][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150577.045][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150577.059][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150577.565][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150577.593][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150577.603][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150577.620][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150578.115][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150578.142][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150578.648][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150578.677][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150579.210][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150579.224][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150579.742][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150579.749][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150580.260][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150580.270][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150580.761][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150580.769][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150581.262][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150581.276][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150581.794][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150581.801][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150582.298][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150582.312][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150582.825][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150582.832][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150583.329][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150583.341][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150583.858][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150583.865][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150584.375][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150584.383][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150584.893][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150584.901][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150585.410][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150585.419][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150585.925][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150585.933][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150586.442][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150586.451][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150586.959][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150586.967][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150587.461][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150587.474][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150587.995][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150588.011][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150588.528][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150588.540][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150589.045][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150589.058][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150589.562][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150589.575][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150590.092][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150590.099][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150590.597][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150590.623][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150591.141][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150591.149][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150591.645][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150591.660][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150592.175][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150592.185][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150592.678][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"\n}\n",
-            "RESPONSE": "[1776150592.693][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150592.701][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150592.724][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150593.228][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150593.241][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150593.759][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150593.766][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150594.262][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150594.280][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150594.792][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150594.799][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150595.295][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150595.308][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150595.825][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150595.832][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150596.329][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150596.346][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150596.860][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150596.866][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150597.377][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150597.391][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150597.896][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150597.914][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150598.415][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150598.441][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150598.961][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150598.969][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150599.478][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150599.493][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150599.995][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150600.010][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150600.528][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150600.541][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150601.045][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150601.060][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150601.561][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150601.574][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150602.080][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150602.099][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150602.596][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150602.611][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150603.129][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150603.142][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150603.647][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150603.665][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150604.179][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150604.197][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150604.698][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150604.717][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150605.229][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150605.243][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150605.758][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150605.766][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150606.262][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150606.276][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150606.778][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150606.789][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150607.278][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150607.290][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150607.809][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"\n}\n",
-            "RESPONSE": "[1776150607.816][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150607.819][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150607.829][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150608.328][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150608.341][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150608.859][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150608.867][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150609.365][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150609.384][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150609.894][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150609.900][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150610.411][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150610.429][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150610.942][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150610.950][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150611.449][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150611.474][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150611.993][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150611.999][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150612.511][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150612.530][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150613.042][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150613.050][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150613.547][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150613.565][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150614.077][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150614.084][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150614.579][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150614.594][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150615.096][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150615.109][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150615.613][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150615.630][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150616.143][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150616.151][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150616.664][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150616.697][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150617.212][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150617.226][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150617.729][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150617.744][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150618.245][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150618.260][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150618.775][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150618.783][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150619.282][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150619.307][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150619.825][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150619.832][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150620.330][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150620.348][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150620.860][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150620.867][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150621.377][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150621.384][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150621.893][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150621.900][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150622.399][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150622.425][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150622.943][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150622.953][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150622.955][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150622.963][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150623.464][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150623.485][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150623.995][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150624.007][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150624.526][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150624.533][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150625.042][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150625.049][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150625.561][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150625.571][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150626.080][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150626.099][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150626.611][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150626.625][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150627.143][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150627.153][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150627.650][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150627.677][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150628.195][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150628.213][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150628.725][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150628.734][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150629.246][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150629.259][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150629.761][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150629.769][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150630.263][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150630.269][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150630.776][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150630.784][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150631.293][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150631.300][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150631.809][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150631.817][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150632.312][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150632.328][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150632.842][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150632.850][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150633.358][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150633.366][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150633.876][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150633.883][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
-        },
-        {
-            "COMMAND": "[1776150634.377][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"\n}\n",
-            "RESPONSE": "[1776150634.384][INFO]: [8e24a0307fe7c623e1bedbcbdb1a7a3c] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']\"}\n  (Session info: chrome=146.0.7680.155)\n"
+            "COMMAND": "[1776151663.524][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] COMMAND GetElementText {\n   \"id\": \"f.0FDDA0E8714E00C252441932900D951C.d.905FFEC88030529BC947574D7BE0BC2A.e.53\"\n}\n",
+            "RESPONSE": "[1776151663.587][INFO]: [ac6380a99d0dd038edfb1a6139bd4c0c] RESPONSE GetElementText \"QA Assignment - Automate Google Forms\\nThanks for your response, Automation Wizard!\\nSubmit another response\\nThis form was created inside Crio.DO.\\nDoes this form look suspicious? Report\\n Forms\"\n"
         }
     ]
 }

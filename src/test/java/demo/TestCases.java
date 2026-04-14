@@ -12,6 +12,7 @@ import org.testng.annotations.Test;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+import java.util.List;
 import java.util.logging.Level;
 import org.openqa.selenium.WebElement;
 // import io.github.bonigarcia.wdm.WebDriverManager;
@@ -51,24 +52,27 @@ public class TestCases {
 
         // 7. Date 7 days ago
         LocalDate date7DaysAgo = LocalDate.now().minusDays(7);
-        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']/ancestor::div[contains(@class,'rFrNMe')]"));
-        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Day of the month']"), String.format("%02d", date7DaysAgo.getDayOfMonth()));
-        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']/ancestor::div[contains(@class,'rFrNMe')]"));
-        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Month']"), String.format("%02d", date7DaysAgo.getMonthValue()));
-        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Year']/ancestor::div[contains(@class,'rFrNMe')]"));
-        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@aria-label='Year']"), String.valueOf(date7DaysAgo.getYear()));
+        String formattedDate = date7DaysAgo.format(DateTimeFormatter.ofPattern("yyyy-MM-dd"));
+        Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What was the date 7 days ago?']]//input[@type='date']"), formattedDate);
 
         // 8. Provide the time (07:30)
-        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']/ancestor::div[contains(@class,'rFrNMe')]"));
         Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']"), "07");
-        Wrappers.clickElement(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']/ancestor::div[contains(@class,'rFrNMe')]"));
         Wrappers.enterText(driver, By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']"), "30");
+
+        WebElement hourInput = driver.findElement(By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Hour']"));
+        WebElement minuteInput = driver.findElement(By.xpath("//div[@role='listitem' and .//span[text()='What is the time right now?']]//input[@aria-label='Minute']"));
+        System.out.println("Hour value after entry: " + hourInput.getAttribute("value"));
+        System.out.println("Minute value after entry: " + minuteInput.getAttribute("value"));
 
         // 9. Submit the form
         driver.findElement(By.xpath("//span[text()='Submit']")).click();
+        System.out.println("URL after submit: " + driver.getCurrentUrl());
+        System.out.println("Title after submit: " + driver.getTitle());
+        List<WebElement> invalidTimeErrors = driver.findElements(By.xpath("//*[contains(.,'Invalid time') ]"));
+        System.out.println("Invalid time errors present: " + invalidTimeErrors.size());
 
         // 10. Read the final confirmation message after submission
-        By confirmationMessageLocator = By.xpath("//div[contains(@class,'freebirdFormviewerViewResponseConfirmationMessage')]");
+        By confirmationMessageLocator = By.xpath("//*[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'thanks for your response') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'your response has been recorded') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'thank you for your response') or contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'response has been recorded')]");
         WebElement confirmationMessageElement = Wrappers.waitForElement(driver, confirmationMessageLocator);
         String confirmationText = confirmationMessageElement.getText();
         System.out.println("Confirmation message: " + confirmationText);
