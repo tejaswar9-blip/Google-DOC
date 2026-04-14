@@ -13,6 +13,7 @@ import org.testng.annotations.Test;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.logging.Level;
+import org.openqa.selenium.WebElement;
 // import io.github.bonigarcia.wdm.WebDriverManager;
 import demo.wrappers.Wrappers;
 
@@ -65,7 +66,12 @@ public class TestCases {
 
         // 9. Submit the form
         driver.findElement(By.xpath("//span[text()='Submit']")).click();
-        Thread.sleep(2000);
+
+        // 10. Read the final confirmation message after submission
+        By confirmationMessageLocator = By.xpath("//div[contains(@class,'freebirdFormviewerViewResponseConfirmationMessage')]");
+        WebElement confirmationMessageElement = Wrappers.waitForElement(driver, confirmationMessageLocator);
+        String confirmationText = confirmationMessageElement.getText();
+        System.out.println("Confirmation message: " + confirmationText);
     }
 
     /*
